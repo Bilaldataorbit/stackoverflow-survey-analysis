@@ -4,7 +4,8 @@ A Python analysis of the 2025 developer survey (49,191 respondents), asking one 
 
 The project covers data cleaning, four analysis notebooks and an interactive Streamlit dashboard.
 
-**Live dashboard:** _add the Streamlit link here after deployment_
+**Live dashboard:** <https://stackoverflow-survey-analysis-lbrpohu5eow25v42kazdqu.streamlit.app/>  
+_(the app sleeps after a period without visitors; if you see a "wake up" button, press it and wait a few seconds)_
 
 ![Age by group](outputs/figures/02_age_by_group.png)
 
@@ -38,6 +39,8 @@ All numbers come from the notebooks. Percentages use only the people who answere
 - Pakistan uses less Bash/Shell (19% vs 50%), PowerShell and Docker (51% vs 73%).
 - Mobile developers are 12% of Pakistani respondents against 3% in the rest of the world, which fits the Dart and Firebase result.
 
+![Languages: Pakistan vs the rest of the world](outputs/figures/02_languages_pakistan_vs_world.png)
+
 **Salary and satisfaction** (salary in US dollars per year, answers between 1,000 and 1,000,000)
 
 - Median salary: Pakistan $8,428 (114 answers), India $17,436, rest of the world $81,210. Dollar amounts are not adjusted for living costs.
@@ -45,6 +48,8 @@ All numbers come from the notebooks. Percentages use only the people who answere
 - In the rest of the world, a Master's degree does not mean a higher median salary than a Bachelor's degree.
 - Job satisfaction (share rating 8 to 10 out of 10): Pakistan 46%, India 46%, rest of the world 51%. Pakistan's interval (38% to 53%) contains the world value, so no real difference can be claimed.
 - Salary and satisfaction are only weakly linked inside each group (Spearman rho about 0.1).
+
+![Salary distribution by group](outputs/figures/03_salary_distribution.png)
 
 ![Median salary by experience](outputs/figures/03_salary_by_experience.png)
 
