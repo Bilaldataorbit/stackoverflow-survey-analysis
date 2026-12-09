@@ -1,0 +1,13 @@
+group,category,n,median,low,high
+Pakistan,"No degree (school, some college, associate)",19,3160.0,2107.0,6000.0
+Pakistan,Bachelor's degree,82,11167.0,7037.0,14538.0
+Pakistan,Master's degree,11,,,
+Pakistan,Professional or doctorate,0,,,
+India,"No degree (school, some college, associate)",62,10694.0,5766.0,13949.0
+India,Bachelor's degree,739,17436.0,15111.0,19761.0
+India,Master's degree,228,25573.0,18598.0,29060.0
+India,Professional or doctorate,8,,,
+Rest of world,"No degree (school, some college, associate)",4711,66666.0,64237.0,69609.0
+Rest of world,Bachelor's degree,9281,84691.0,83531.0,87011.0
+Rest of world,Master's degree,6520,81685.0,81210.0,83531.0
+Rest of world,Professional or doctorate,1306,89714.0,86134.0,93312.0

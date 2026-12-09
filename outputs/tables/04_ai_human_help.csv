@@ -1,0 +1,31 @@
+item,group,n,share,low,high
+I don’t think I’ll need help from people anymore,Pakistan,154,8.4,5.0,13.9
+I don’t think I’ll need help from people anymore,India,1687,6.3,5.3,7.6
+I don’t think I’ll need help from people anymore,Rest of world,27353,4.1,3.9,4.4
+Other (please specify):,Pakistan,154,1.9,0.7,5.6
+Other (please specify):,India,1687,1.6,1.1,2.3
+Other (please specify):,Rest of world,27353,6.4,6.2,6.7
+When I don’t trust AI’s answers,Pakistan,154,48.7,40.9,56.5
+When I don’t trust AI’s answers,India,1687,57.9,55.5,60.2
+When I don’t trust AI’s answers,Rest of world,27353,76.5,76.0,77.0
+When I have ethical or security concerns about code,Pakistan,154,49.4,41.6,57.2
+When I have ethical or security concerns about code,India,1687,52.5,50.1,54.9
+When I have ethical or security concerns about code,Rest of world,27353,62.3,61.7,62.9
+When I need help fixing complex or unfamiliar code,Pakistan,154,42.2,34.7,50.1
+When I need help fixing complex or unfamiliar code,India,1687,49.4,47.1,51.8
+When I need help fixing complex or unfamiliar code,Rest of world,27353,49.9,49.3,50.5
+When I need quick help troubleshooting,Pakistan,154,23.4,17.4,30.7
+When I need quick help troubleshooting,India,1687,26.0,23.9,28.1
+When I need quick help troubleshooting,Rest of world,27353,27.6,27.0,28.1
+When I want to compare different solutions,Pakistan,154,38.3,31.0,46.2
+When I want to compare different solutions,India,1687,36.2,33.9,38.5
+When I want to compare different solutions,Rest of world,27353,44.7,44.1,45.3
+When I want to fully understand something,Pakistan,154,47.4,39.7,55.3
+When I want to fully understand something,India,1687,52.1,49.7,54.5
+When I want to fully understand something,Rest of world,27353,61.9,61.3,62.5
+When I want to learn best practices,Pakistan,154,48.1,40.3,55.9
+When I want to learn best practices,India,1687,48.4,46.1,50.8
+When I want to learn best practices,Rest of world,27353,58.8,58.2,59.3
+When I’m stuck and can’t explain the problem,Pakistan,154,56.5,48.6,64.1
+When I’m stuck and can’t explain the problem,India,1687,56.0,53.6,58.4
+When I’m stuck and can’t explain the problem,Rest of world,27353,54.5,53.9,55.1

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+# The raw survey file is not re-distributed (ODbL 1.0): download it from the official repository.
+data/raw/*
+!data/raw/.gitkeep
+# Cleaned respondent-level data is not published either; only summary tables are.
+data/processed/*
+!data/processed/.gitkeep

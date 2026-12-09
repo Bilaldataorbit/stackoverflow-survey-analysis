@@ -1,0 +1,16 @@
+group,category,n,share_satisfied,low,high
+Pakistan,Remote,39,59.0,43.4,72.9
+Pakistan,"Hybrid, mostly flexible",12,,,
+Pakistan,"Hybrid, mostly in-person",27,29.6,15.9,48.5
+Pakistan,In-person,59,44.1,32.2,56.7
+Pakistan,Your choice (flexible),12,,,
+India,Remote,395,49.6,44.7,54.5
+India,"Hybrid, mostly flexible",205,44.4,37.8,51.2
+India,"Hybrid, mostly in-person",366,40.2,35.3,45.3
+India,In-person,465,42.2,37.7,46.7
+India,Your choice (flexible),100,63.0,53.2,71.8
+Rest of world,Remote,7262,53.3,52.1,54.4
+Rest of world,"Hybrid, mostly flexible",3710,51.0,49.4,52.6
+Rest of world,"Hybrid, mostly in-person",3950,47.3,45.8,48.9
+Rest of world,In-person,2834,46.2,44.4,48.0
+Rest of world,Your choice (flexible),2667,55.4,53.5,57.3

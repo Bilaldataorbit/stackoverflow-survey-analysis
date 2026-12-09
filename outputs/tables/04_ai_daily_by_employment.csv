@@ -1,0 +1,13 @@
+group,category,n,share,low,high
+Pakistan,Employed,123,77.2,69.1,83.8
+Pakistan,Freelance / self-employed,56,67.9,54.8,78.6
+Pakistan,Student,27,59.3,40.7,75.5
+Pakistan,Not employed,7,,,
+India,Employed,1525,62.2,59.7,64.6
+India,Freelance / self-employed,218,63.3,56.7,69.4
+India,Student,390,55.4,50.4,60.2
+India,Not employed,114,50.9,41.8,59.9
+Rest of world,Employed,22296,47.0,46.4,47.7
+Rest of world,Freelance / self-employed,4414,50.9,49.4,52.4
+Rest of world,Student,2374,38.5,36.6,40.5
+Rest of world,Not employed,1357,39.6,37.0,42.2

@@ -1,0 +1,25 @@
+group,category,n,median,low,high
+Pakistan,"Developer, full-stack",51,10133.0,6321.0,14749.0
+Pakistan,"Developer, back-end",9,,,
+Pakistan,"Architect, software or solutions",7,,,
+Pakistan,"Developer, desktop or enterprise applications",4,,,
+Pakistan,"Developer, front-end",6,,,
+Pakistan,"Developer, embedded applications or devices",1,,,
+Pakistan,Engineering manager,2,,,
+Pakistan,"Developer, mobile",16,6250.0,3366.0,14047.0
+India,"Developer, full-stack",338,13949.0,12786.0,15692.0
+India,"Developer, back-end",204,22667.0,17436.0,26735.0
+India,"Architect, software or solutions",72,47077.0,40684.0,55795.0
+India,"Developer, desktop or enterprise applications",32,26444.0,18257.0,51741.0
+India,"Developer, front-end",74,11043.0,7928.0,15188.0
+India,"Developer, embedded applications or devices",15,27898.0,8718.0,45333.0
+India,Engineering manager,29,56957.0,46496.0,75556.0
+India,"Developer, mobile",54,10462.0,8428.0,13949.0
+Rest of world,"Developer, full-stack",6851,75410.0,75000.0,77601.0
+Rest of world,"Developer, back-end",3633,82370.0,81210.0,84691.0
+Rest of world,"Architect, software or solutions",1521,104413.0,102065.0,109054.0
+Rest of world,"Developer, desktop or enterprise applications",1067,76570.0,70954.0,81210.0
+Rest of world,"Developer, front-end",1005,68600.0,64667.0,71899.0
+Rest of world,"Developer, embedded applications or devices",738,81210.0,77728.0,84691.0
+Rest of world,Engineering manager,674,135000.0,123191.0,139218.0
+Rest of world,"Developer, mobile",668,80000.0,73692.0,85334.0

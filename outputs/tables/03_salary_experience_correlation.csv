@@ -1,0 +1,4 @@
+group,n,spearman rho (salary vs years of experience)
+Pakistan,111,0.42
+India,1004,0.57
+Rest of world,21644,0.42

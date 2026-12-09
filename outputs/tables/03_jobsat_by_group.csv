@@ -1,0 +1,4 @@
+group,n,average rating (0-10),median rating,"share satisfied (8-10), %",ci_low,ci_high
+Pakistan,173,7.1,7.0,45.7,38.4,53.1
+India,1729,7.1,7.0,45.9,43.6,48.3
+Rest of world,23944,7.2,8.0,51.1,50.5,51.7

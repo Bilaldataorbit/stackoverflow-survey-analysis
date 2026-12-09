@@ -1,0 +1,19 @@
+type,item,Pakistan %,Pakistan 95% range,India %,Rest of world %,Pakistan - world (pp),differs
+Databases,MySQL,63.8,56 to 71,59.5,40.1,23.8,yes
+Databases,PostgreSQL,49.3,42 to 57,52.8,57.2,-7.8,no
+Databases,MongoDB,48.7,41 to 57,46.1,22.9,25.7,yes
+Databases,SQLite,36.2,29 to 44,31.7,38.8,-2.6,no
+Databases,Microsoft SQL Server,28.3,22 to 36,24.9,31.2,-2.9,no
+Databases,MariaDB,25.7,19 to 33,14.6,23.5,2.2,no
+Cloud platforms and tools,npm,68.3,60 to 76,55.3,57.4,10.9,yes
+Cloud platforms and tools,Docker,50.8,42 to 60,60.8,72.6,-21.7,yes
+Cloud platforms and tools,Amazon Web Services (AWS),48.3,40 to 57,52.2,43.2,5.1,no
+Cloud platforms and tools,Firebase,44.2,36 to 53,25.2,12.3,31.9,yes
+Cloud platforms and tools,Google Cloud,38.3,30 to 47,32.6,24.2,14.1,yes
+Cloud platforms and tools,Vite,35.8,28 to 45,26.6,25.5,10.3,yes
+Web frameworks,Node.js,64.1,56 to 71,56.4,49.6,14.4,yes
+Web frameworks,React,62.7,55 to 70,56.3,45.2,17.5,yes
+Web frameworks,Express,41.2,34 to 49,35.5,19.2,22.0,yes
+Web frameworks,Next.js,41.2,34 to 49,30.2,20.7,20.5,yes
+Web frameworks,jQuery,32.7,26 to 40,24.3,24.0,8.7,yes
+Web frameworks,FastAPI,22.9,17 to 30,22.8,14.6,8.3,yes
